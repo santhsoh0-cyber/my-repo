@@ -1,17 +1,10 @@
 def add_one(lst):
     n = len(lst)
-
-    # Traverse from last digit
     for i in range(n - 1, -1, -1):
         if lst[i] < 9:
             lst[i] += 1
             return lst
         lst[i] = 0
-
-    # If all digits were 9
     return [1] + lst
-
-
-# Example
 num = [1, 2, 3]
 print(add_one(num))
